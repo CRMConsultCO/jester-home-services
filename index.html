@@ -6,6 +6,13 @@
 <title>Jester's Home Services | Stockton, Kansas</title>
 <meta name="description" content="Jester's Home Services — more than just a handyman. Home repair, remodeling, and landscaping serving Stockton, Kansas and the surrounding area.">
 <link rel="stylesheet" href="style.css">
+<script>
+  // Apply any saved theme before first paint, to avoid a flash of the wrong theme.
+  try {
+    var savedTheme = localStorage.getItem('jhs-theme');
+    if (savedTheme) document.documentElement.setAttribute('data-theme', savedTheme);
+  } catch (err) { /* localStorage unavailable; falls back to OS preference */ }
+</script>
 </head>
 <body>
 
@@ -20,6 +27,8 @@
     </nav>
   </div>
 </header>
+
+<button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">&#9790;</button>
 
 <section id="top" class="hero">
   <div class="hero-content">
@@ -135,6 +144,34 @@
   }
 
   loadGallery();
+
+  // --- Dark mode toggle -----------------------------------------------------
+  (function () {
+    var root = document.documentElement;
+    var toggle = document.getElementById('theme-toggle');
+    var SUN = '☀';   // shown when currently dark (click to go light)
+    var MOON = '☾';  // shown when currently light (click to go dark)
+
+    function isDark() {
+      var forced = root.getAttribute('data-theme');
+      if (forced === 'dark') return true;
+      if (forced === 'light') return false;
+      return window.matchMedia('(prefers-color-scheme: dark)').matches;
+    }
+
+    function syncIcon() {
+      toggle.textContent = isDark() ? SUN : MOON;
+    }
+
+    toggle.addEventListener('click', function () {
+      var next = isDark() ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('jhs-theme', next); } catch (err) { /* ignore */ }
+      syncIcon();
+    });
+
+    syncIcon();
+  })();
 </script>
 
 </body>
