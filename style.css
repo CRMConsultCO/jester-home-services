@@ -1,12 +1,11 @@
 :root {
-  --ink: #273309;
-  --ink-deep: #343f1a;
+  --ink: #141210;
+  --ink-deep: #2f2318;
   --paper: #f6f3ee;
   --paper-dim: #e9e3d7;
-  --rust: #7bac04;
+  --rust: #8a5a2e;
   --brown: #412b00;
-  --olive: #5b7026;
-  --muted: #5b7026;
+  --muted: #8a8075;
   --serif: Georgia, "Times New Roman", serif;
   --sans: "Helvetica Neue", Arial, sans-serif;
 
@@ -22,22 +21,22 @@
 /* Dark theme: follows the OS/browser setting by default, or the manual toggle */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --page-bg: #14170c;
-    --page-text: #e9e3d7;
-    --alt-bg: #1b2011;
-    --body-copy: #c9cdb8;
-    --muted-text: #9bab7c;
-    --link-border: #e9e3d7;
+    --page-bg: #16120d;
+    --page-text: #ece7da;
+    --alt-bg: #221a12;
+    --body-copy: #cdbfae;
+    --muted-text: #a89884;
+    --link-border: #ece7da;
   }
 }
 
 [data-theme="dark"] {
-  --page-bg: #14170c;
-  --page-text: #e9e3d7;
-  --alt-bg: #1b2011;
-  --body-copy: #c9cdb8;
-  --muted-text: #9bab7c;
-  --link-border: #e9e3d7;
+  --page-bg: #16120d;
+  --page-text: #ece7da;
+  --alt-bg: #221a12;
+  --body-copy: #cdbfae;
+  --muted-text: #a89884;
+  --link-border: #ece7da;
 }
 
 * { box-sizing: border-box; }
@@ -115,8 +114,8 @@ nav a {
   justify-content: center;
   text-align: center;
   background:
-    linear-gradient(180deg, rgba(39,51,9,0.35) 0%, rgba(39,51,9,0.8) 100%),
-    linear-gradient(135deg, #343f1a 0%, #273309 65%);
+    linear-gradient(180deg, rgba(20,18,16,0.35) 0%, rgba(20,18,16,0.8) 100%),
+    linear-gradient(135deg, #2f2318 0%, #141210 65%);
   color: var(--paper);
   position: relative;
 }
@@ -223,7 +222,7 @@ nav a {
 .gallery-tile {
   aspect-ratio: 1 / 1;
   overflow: hidden;
-  background: linear-gradient(135deg, #5b7026 0%, #273309 100%);
+  background: linear-gradient(135deg, #4a4038 0%, #1d1a16 100%);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -274,7 +273,7 @@ nav a {
   width: 38px;
   height: 38px;
   border-radius: 50%;
-  border: none;
+  border: 1.5px solid rgba(255,255,255,0.45);
   background: var(--ink);
   color: var(--paper-dim);
   cursor: pointer;
@@ -283,7 +282,7 @@ nav a {
   justify-content: center;
   font-size: 1.05rem;
   line-height: 1;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.35);
   transition: transform 0.2s ease;
 }
 
