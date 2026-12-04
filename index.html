@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jester's Home Services | Stockton, Kansas</title>
+<meta name="description" content="Jester's Home Services — more than just a handyman. Home repair, remodeling, and landscaping serving Stockton, Kansas and the surrounding area.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="#top" class="logo">Jester's <span>Home Services</span></a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#gallery">Our Work</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="btn-small">Get a Quote</a>
+    </nav>
+  </div>
+</header>
+
+<section id="top" class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Serving Stockton, Kansas &amp; the surrounding area</p>
+    <h1>More than just a handyman.</h1>
+    <p class="lead">Home repair, remodeling, and landscaping done right — by a neighbor you can trust.</p>
+    <a href="#contact" class="btn">Request a Free Estimate</a>
+  </div>
+</section>
+
+<section id="services" class="services">
+  <div class="wrap">
+    <h2>What I Do</h2>
+    <div class="service-grid">
+      <div class="service-card">
+        <h3>Home Repair</h3>
+        <p>From drywall and leaky faucets to everyday fixes — the stuff that's been on your list too long.</p>
+      </div>
+      <div class="service-card">
+        <h3>Remodeling</h3>
+        <p>Kitchens, bathrooms, and room updates, planned and built with care from start to finish.</p>
+      </div>
+      <div class="service-card">
+        <h3>Landscaping</h3>
+        <p>Lawn care, beds, fencing, and outdoor projects that make your property easier to enjoy.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery" class="gallery">
+  <div class="wrap">
+    <h2>Recent Work</h2>
+    <p class="section-note">Fresh photos from the job site — updated as new projects wrap up.</p>
+    <div id="gallery-grid" class="gallery-grid">
+      <!-- Placeholder tiles for the prototype. In production, loadGallery() below
+           replaces this with live photos pulled from a shared Google Drive folder. -->
+      <div class="gallery-tile placeholder"><span>Before / After</span></div>
+      <div class="gallery-tile placeholder"><span>Kitchen Remodel</span></div>
+      <div class="gallery-tile placeholder"><span>Deck Build</span></div>
+      <div class="gallery-tile placeholder"><span>Landscaping</span></div>
+      <div class="gallery-tile placeholder"><span>Fence Repair</span></div>
+      <div class="gallery-tile placeholder"><span>Bathroom Update</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="wrap">
+    <h2>About Jester</h2>
+    <p>A trade of all kinds — repair, remodeling, and landscaping handled by one person who shows up, does it right, and sticks around to stand behind the work. Most of my work comes from word of mouth, and I'd rather earn a good reputation one job at a time than cut corners to move faster.</p>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Get in Touch</h2>
+    <p class="section-note">Calls and texts welcome — that's still the fastest way to reach me.</p>
+    <div class="contact-grid">
+      <a class="contact-item" href="tel:+1-000-000-0000">📞 (000) 000-0000</a>
+      <a class="contact-item" href="mailto:jester@example.com">✉️ jester@example.com</a>
+      <span class="contact-item">📍 Stockton, Kansas</span>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; <span id="year"></span> Jester's Home Services. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // --- Gallery loader (prototype stub) -------------------------------------
+  // In production this fetches a small JSON feed (built from a shared Google
+  // Drive folder) and replaces the placeholder tiles above with real photos.
+  // Leaving GALLERY_SOURCE empty keeps the static placeholders so the
+  // prototype works with zero backend set up.
+  const GALLERY_SOURCE = ""; // e.g. a published Apps Script Web App URL
+
+  async function loadGallery() {
+    if (!GALLERY_SOURCE) return;
+    try {
+      const res = await fetch(GALLERY_SOURCE);
+      const photos = await res.json(); // expect [{ id, name, thumbnailUrl }, ...]
+      const grid = document.getElementById('gallery-grid');
+      grid.innerHTML = photos.map(p => `
+        <div class="gallery-tile">
+          <img src="${p.thumbnailUrl}" alt="${p.name || 'Project photo'}" loading="lazy">
+        </div>
+      `).join('');
+    } catch (err) {
+      console.warn('Gallery feed unavailable, showing placeholders.', err);
+    }
+  }
+
+  loadGallery();
+</script>
+
+</body>
+</html>
