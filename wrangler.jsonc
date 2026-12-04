@@ -1,0 +1,8 @@
+{
+	"name": "jester-home-services",
+	// Static site — no Worker script needed
+	"compatibility_date": "2026-12-03",
+	"assets": {
+		"directory": "./"
+	}
+}
