@@ -1,9 +1,12 @@
 :root {
-  --ink: #141210;
+  --ink: #273309;
+  --ink-deep: #343f1a;
   --paper: #f6f3ee;
   --paper-dim: #e9e3d7;
-  --rust: #a9492b;
-  --muted: #8a8075;
+  --rust: #7bac04;
+  --brown: #412b00;
+  --olive: #5b7026;
+  --muted: #5b7026;
   --serif: Georgia, "Times New Roman", serif;
   --sans: "Helvetica Neue", Arial, sans-serif;
 }
@@ -82,8 +85,8 @@ nav a {
   justify-content: center;
   text-align: center;
   background:
-    linear-gradient(180deg, rgba(20,18,16,0.35) 0%, rgba(20,18,16,0.75) 100%),
-    linear-gradient(135deg, #3a332d 0%, #141210 65%);
+    linear-gradient(180deg, rgba(39,51,9,0.35) 0%, rgba(39,51,9,0.8) 100%),
+    linear-gradient(135deg, #343f1a 0%, #273309 65%);
   color: var(--paper);
   position: relative;
 }
@@ -153,7 +156,7 @@ nav a {
 .service-row.reverse .service-copy { order: 1; }
 
 .service-media {
-  background: linear-gradient(135deg, #5a4d41 0%, #2b241e 100%);
+  background: linear-gradient(135deg, #412b00 0%, #273309 100%);
 }
 
 .service-copy {
@@ -190,7 +193,7 @@ nav a {
 .gallery-tile {
   aspect-ratio: 1 / 1;
   overflow: hidden;
-  background: linear-gradient(135deg, #4a4038 0%, #1d1a16 100%);
+  background: linear-gradient(135deg, #5b7026 0%, #273309 100%);
   display: flex;
   align-items: center;
   justify-content: center;
