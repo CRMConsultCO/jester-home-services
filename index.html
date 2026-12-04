@@ -11,52 +11,68 @@
 
 <header class="site-header">
   <div class="wrap">
-    <a href="#top" class="logo">Jester's <span>Home Services</span></a>
+    <a href="#top" class="wordmark">JESTER'S</a>
     <nav>
       <a href="#services">Services</a>
-      <a href="#gallery">Our Work</a>
+      <a href="#work">Work</a>
       <a href="#about">About</a>
-      <a href="#contact" class="btn-small">Get a Quote</a>
+      <a href="#contact">Contact</a>
     </nav>
   </div>
 </header>
 
 <section id="top" class="hero">
-  <div class="wrap">
-    <p class="eyebrow">Serving Stockton, Kansas &amp; the surrounding area</p>
-    <h1>More than just a handyman.</h1>
-    <p class="lead">Home repair, remodeling, and landscaping done right — by a neighbor you can trust.</p>
-    <a href="#contact" class="btn">Request a Free Estimate</a>
+  <div class="hero-content">
+    <p class="kicker">Stockton, Kansas</p>
+    <h1>More than<br>just a handyman.</h1>
+    <a href="#contact" class="btn-ghost">Request an Estimate</a>
+  </div>
+  <div class="scroll-cue">Scroll</div>
+</section>
+
+<section id="services" class="statement">
+  <div class="wrap-narrow">
+    <p class="statement-text">Repair, remodeling, and landscaping — handled by one person who shows up, does it right, and stands behind every job.</p>
   </div>
 </section>
 
-<section id="services" class="services">
-  <div class="wrap">
-    <h2>What I Do</h2>
-    <div class="service-grid">
-      <div class="service-card">
-        <h3>Home Repair</h3>
-        <p>From drywall and leaky faucets to everyday fixes — the stuff that's been on your list too long.</p>
-      </div>
-      <div class="service-card">
-        <h3>Remodeling</h3>
-        <p>Kitchens, bathrooms, and room updates, planned and built with care from start to finish.</p>
-      </div>
-      <div class="service-card">
-        <h3>Landscaping</h3>
-        <p>Lawn care, beds, fencing, and outdoor projects that make your property easier to enjoy.</p>
-      </div>
+<section class="service-rows">
+  <article class="service-row">
+    <div class="service-media" aria-hidden="true"></div>
+    <div class="service-copy">
+      <span class="service-index">01</span>
+      <h2>Home Repair</h2>
+      <p>Drywall, leaky faucets, the everyday fixes that have been on the list too long. Fast, clean, done right the first time.</p>
     </div>
-  </div>
+  </article>
+  <article class="service-row reverse">
+    <div class="service-media" aria-hidden="true"></div>
+    <div class="service-copy">
+      <span class="service-index">02</span>
+      <h2>Remodeling</h2>
+      <p>Kitchens, bathrooms, and room updates — planned carefully and built to last, from the first sketch to the final coat.</p>
+    </div>
+  </article>
+  <article class="service-row">
+    <div class="service-media" aria-hidden="true"></div>
+    <div class="service-copy">
+      <span class="service-index">03</span>
+      <h2>Landscaping</h2>
+      <p>Lawn care, beds, fencing, and outdoor builds that make a property easier — and better — to live with.</p>
+    </div>
+  </article>
 </section>
 
-<section id="gallery" class="gallery">
+<section id="work" class="work">
   <div class="wrap">
-    <h2>Recent Work</h2>
-    <p class="section-note">Fresh photos from the job site — updated as new projects wrap up.</p>
+    <div class="section-head">
+      <h2>Recent Work</h2>
+      <p>Photos from the job site, added as projects wrap up.</p>
+    </div>
     <div id="gallery-grid" class="gallery-grid">
-      <!-- Placeholder tiles for the prototype. In production, loadGallery() below
-           replaces this with live photos pulled from a shared Google Drive folder. -->
+      <!-- Placeholder tiles for the prototype. loadGallery() below swaps these
+           for live photos pulled from a shared Google Drive folder once that
+           feed is wired up. -->
       <div class="gallery-tile placeholder"><span>Before / After</span></div>
       <div class="gallery-tile placeholder"><span>Kitchen Remodel</span></div>
       <div class="gallery-tile placeholder"><span>Deck Build</span></div>
@@ -68,27 +84,27 @@
 </section>
 
 <section id="about" class="about">
-  <div class="wrap">
-    <h2>About Jester</h2>
-    <p>A trade of all kinds — repair, remodeling, and landscaping handled by one person who shows up, does it right, and sticks around to stand behind the work. Most of my work comes from word of mouth, and I'd rather earn a good reputation one job at a time than cut corners to move faster.</p>
+  <div class="wrap-narrow">
+    <p class="kicker">About</p>
+    <p class="about-text">A trade of all kinds, under one name. Most of the work still comes from word of mouth — and that's by design. A good reputation, earned one job at a time, matters more than moving fast.</p>
   </div>
 </section>
 
 <section id="contact" class="contact">
-  <div class="wrap">
-    <h2>Get in Touch</h2>
-    <p class="section-note">Calls and texts welcome — that's still the fastest way to reach me.</p>
-    <div class="contact-grid">
-      <a class="contact-item" href="tel:+1-000-000-0000">📞 (000) 000-0000</a>
-      <a class="contact-item" href="mailto:jester@example.com">✉️ jester@example.com</a>
-      <span class="contact-item">📍 Stockton, Kansas</span>
+  <div class="wrap-narrow">
+    <p class="kicker">Get in Touch</p>
+    <h2>Calls and texts<br>welcome.</h2>
+    <div class="contact-links">
+      <a href="tel:+1-000-000-0000">(000) 000-0000</a>
+      <a href="mailto:jester@example.com">jester@example.com</a>
     </div>
   </div>
 </section>
 
 <footer class="site-footer">
   <div class="wrap">
-    <p>&copy; <span id="year"></span> Jester's Home Services. All rights reserved.</p>
+    <span class="wordmark small">JESTER'S HOME SERVICES</span>
+    <p>&copy; <span id="year"></span> · Stockton, Kansas</p>
   </div>
 </footer>
 
